@@ -34,35 +34,35 @@
             buttonAdd = new Button();
             buttonSub = new Button();
             buttonMul = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            button6 = new Button();
+            buttonDiv = new Button();
+            buttonPow = new Button();
+            buttonMod = new Button();
             SuspendLayout();
             // 
             // textBoxNum1
             // 
-            textBoxNum1.Location = new Point(69, 72);
+            textBoxNum1.Location = new Point(68, 75);
             textBoxNum1.Name = "textBoxNum1";
             textBoxNum1.Size = new Size(100, 23);
             textBoxNum1.TabIndex = 0;
             // 
             // textBoxNum2
             // 
-            textBoxNum2.Location = new Point(225, 75);
+            textBoxNum2.Location = new Point(214, 75);
             textBoxNum2.Name = "textBoxNum2";
             textBoxNum2.Size = new Size(100, 23);
             textBoxNum2.TabIndex = 1;
             // 
             // textBoxResult
             // 
-            textBoxResult.Location = new Point(377, 76);
+            textBoxResult.Location = new Point(372, 75);
             textBoxResult.Name = "textBoxResult";
             textBoxResult.Size = new Size(100, 23);
             textBoxResult.TabIndex = 2;
             // 
             // buttonAdd
             // 
-            buttonAdd.Location = new Point(68, 156);
+            buttonAdd.Location = new Point(74, 148);
             buttonAdd.Name = "buttonAdd";
             buttonAdd.Size = new Size(75, 23);
             buttonAdd.TabIndex = 3;
@@ -72,7 +72,7 @@
             // 
             // buttonSub
             // 
-            buttonSub.Location = new Point(72, 218);
+            buttonSub.Location = new Point(74, 218);
             buttonSub.Name = "buttonSub";
             buttonSub.Size = new Size(75, 23);
             buttonSub.TabIndex = 4;
@@ -90,41 +90,44 @@
             buttonMul.UseVisualStyleBackColor = true;
             buttonMul.Click += buttonMul_Click;
             // 
-            // button4
+            // buttonDiv
             // 
-            button4.Location = new Point(212, 163);
-            button4.Name = "button4";
-            button4.Size = new Size(75, 23);
-            button4.TabIndex = 6;
-            button4.Text = "button4";
-            button4.UseVisualStyleBackColor = true;
+            buttonDiv.Location = new Point(222, 148);
+            buttonDiv.Name = "buttonDiv";
+            buttonDiv.Size = new Size(75, 23);
+            buttonDiv.TabIndex = 6;
+            buttonDiv.Text = "/";
+            buttonDiv.UseVisualStyleBackColor = true;
+            buttonDiv.Click += buttonDiv_Click;
             // 
-            // button5
+            // buttonPow
             // 
-            button5.Location = new Point(214, 219);
-            button5.Name = "button5";
-            button5.Size = new Size(75, 23);
-            button5.TabIndex = 7;
-            button5.Text = "button5";
-            button5.UseVisualStyleBackColor = true;
+            buttonPow.Location = new Point(222, 218);
+            buttonPow.Name = "buttonPow";
+            buttonPow.Size = new Size(75, 23);
+            buttonPow.TabIndex = 7;
+            buttonPow.Text = "^";
+            buttonPow.UseVisualStyleBackColor = true;
+            buttonPow.Click += buttonPow_Click;
             // 
-            // button6
+            // buttonMod
             // 
-            button6.Location = new Point(222, 303);
-            button6.Name = "button6";
-            button6.Size = new Size(75, 23);
-            button6.TabIndex = 8;
-            button6.Text = "button6";
-            button6.UseVisualStyleBackColor = true;
+            buttonMod.Location = new Point(222, 295);
+            buttonMod.Name = "buttonMod";
+            buttonMod.Size = new Size(75, 23);
+            buttonMod.TabIndex = 8;
+            buttonMod.Text = "%";
+            buttonMod.UseVisualStyleBackColor = true;
+            buttonMod.Click += buttonMod_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(button6);
-            Controls.Add(button5);
-            Controls.Add(button4);
+            Controls.Add(buttonMod);
+            Controls.Add(buttonPow);
+            Controls.Add(buttonDiv);
             Controls.Add(buttonMul);
             Controls.Add(buttonSub);
             Controls.Add(buttonAdd);
@@ -145,8 +148,8 @@
         private Button buttonAdd;
         private Button buttonSub;
         private Button buttonMul;
-        private Button button4;
-        private Button button5;
-        private Button button6;
+        private Button buttonDiv;
+        private Button buttonPow;
+        private Button buttonMod;
     }
 }
